@@ -846,6 +846,18 @@
     }
   }
 
+  @media (max-width: 359px) {
+    .app-header {
+      column-gap: var(--space-1);
+      padding-inline: var(--space-2);
+    }
+
+    .c-element-link {
+      width: 42px;
+      height: 42px;
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .c-element-link {
       transition: none;
